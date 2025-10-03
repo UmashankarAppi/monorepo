@@ -1,0 +1,8 @@
+:root {
+  --color-primary: #1976d2;
+  --color-secondary: #9c27b0;
+  --color-error: #d32f2f;
+
+  --font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+  --font-size: 14px;
+}
